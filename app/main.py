@@ -2,6 +2,8 @@ from fastapi import FastAPI
 from app.api.v1 import auth, users, reels
 from app.core.config import settings
 
+import utils.transport
+import utils.session
 app = FastAPI(title=settings.PROJECT_NAME, version=settings.VERSION)
 
 # Include API routers
